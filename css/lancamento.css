@@ -7,7 +7,7 @@
     font-size: 16px;
     line-height: 1.5;
     color: #000;
-    margin: 2-px 100px;
+    margin: 20px 100px;
     text-align: left;
 }
 
@@ -27,7 +27,8 @@
 .tabelaCarros {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 20px;
+    padding: 20px;
 
 }
 
@@ -71,17 +72,42 @@
     flex-direction: column;
     flex-grow: 1;
 }
-.veiculoInformacao h5{
+
+.textoContainer h5 {
     margin: 0;
     font-size: 12px;
     text-align: left;
     font-weight: bold;
-    color: #1351d8;  
+    color: #1351d8;
 }
-.veiculoInformacao p{
+
+.textoContainer p {
     margin: 0;
     font-size: 11px;
     text-align: left;
     color: #000;
 
+}
+
+.submitBotao {
+    background-color: #1351d8;
+    color: #FFF;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 10px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 200%;
+
+}
+.submitBotao:hover{
+    background-color: #1351d8;
+    color: #FFF;
+    transform: translateY(-2px);
 }

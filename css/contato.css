@@ -1,0 +1,105 @@
+.contatoPagina {
+    display: flex;
+    max-width: 900px;
+    margin: 30px auto;
+    gap: 40px;
+    align-items: 0 20px;
+    
+}
+.contatoImagem{
+    flex: 1;
+    min-width: 0;
+}
+.contatoImagem img{
+    width: 100%;
+height: auto;
+}
+.formularioContainer{
+    max-width: 300px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.formulario h3{
+    color: black;
+    text-align: left;
+    margin-bottom: 5px;
+    font-size: 1.3rem;
+
+}
+.inputgrup{
+    position: relative;
+}
+
+
+.inputgrup input,
+.inputgrup select,
+.inputgrup textarea {
+    width: 100%;
+    padding: 7px 15px;
+    border: 1px solid #fff;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background-color: #fff;
+    transition: all 03 ease;
+}
+
+.inputgrup input:focus,
+.inputgrup select:focus,
+.inputgrup textarea:focus {
+    border-color: #00274c;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 2px rgba(0, 39, 76, 0.1);
+}
+
+.inputgrup select {
+    appearance: none;
+    color: #555;
+}
+
+.iputgrup textarea {
+    resize: vertical;
+    max-height: 30px;
+    max-height: 80px;
+
+}
+
+.submitBotao {
+    background-color: #1351d8;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.submitBotao:hover {
+    background-color: #00274c;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .contatoPagina {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .formularioContainer {
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+}
